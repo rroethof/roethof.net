@@ -12,7 +12,7 @@ description: "A sysadmin's sarcastic look at the December 2026 vulnerability pil
 
 *Just when you thought you could start winding down.*
 
-The plan was simple. Close the year, hand in the last tickets, buy the good cheese, and sit down to a quiet Christmas dinner with a clear head. Then Jan Guldentops posted a warning on LinkedIn this morning, and Frank Leest followed with four more. Cisco, VMware, Oracle and Linux all have a serious hole, PHP joins this afternoon, and Fortinet showed up uninvited. The attackers did not get the memo about the holidays.
+The plan was simple. Close the year, hand in the last tickets, buy the good cheese, and sit down to a quiet Christmas dinner with a clear head. Then Jan Guldentops posted a warning on LinkedIn this morning, and Frank Leest followed with four more. Cisco, VMware, Oracle and Linux all have a serious hole, PHP joined the list this afternoon, and Fortinet showed up uninvited. The attackers did not get the memo about the holidays.
 
 ## The Perimeter Is the Gift
 
@@ -46,11 +46,11 @@ Install your vendor's kernel update, check the vendor advisory and not the upstr
 
 ## PHP, Right on Schedule
 
-The PHP team announced on 16 December that security releases for all supported versions ship today, between 14:00 and 14:30 UTC. The highest severity is critical, but the team says the critical issues need a non-default configuration or an uncommon setup. Details and version numbers come with the release.
+On 17 December, the PHP team [released security updates](https://www.php.net/archive/2026.php#2026-12-17-1) for all five supported branches: 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1. In its pre-announcement, the team said the issues it rated critical require a non-default configuration or an uncommon setup.
 
 This is not October. PHP2Shell was an out-of-cycle emergency, unauthenticated RCE on any web-facing install. Today's release is part of the regular four-week cycle, and the same warning went out before the 19 November release. That is the signal. Critical fixes in PHP are now a calendar item, like the office Christmas party, except nobody is looking forward to it. The question is whether your process treats it that way.
 
-Frank Leest made the right point. Most organizations do not know which PHP versions they run, let alone with what configuration. PHP hides in monitoring tools, control panels and internal apps nobody has touched in years. Know where it runs before the release lands.
+Frank Leest made the right point. Most organizations do not know which PHP versions they run, let alone with what configuration. PHP hides in monitoring tools, control panels and internal apps nobody has touched in years. Know where it runs before the next release lands.
 
 Then the traps. On RHEL or Ubuntu LTS the fix is backported, so the version number does not move like upstream. Check the vendor advisory and the package changelog for the CVE, not the version string. Containers, third-party repos and PHP bundled inside other products are not touched by a system update. And restart PHP-FPM or Apache afterwards. A patched package with an unpatched process in memory protects nothing. PHP 8.2 also reaches end of life on 31 December. Plan that upgrade now, unless you enjoy starting the new year with an unsupported runtime.
 
@@ -94,4 +94,4 @@ Fortinet PSIRT advisory FG-IR-26-280, 9 December 2026.
 
 Juan Agustin Niccolini, "Dirty Wrap: any user becomes root through kTLS", agus.red, 16 December 2026.
 
-PHP.net news archive 2026, "Upcoming Critical PHP Security Release", 16 December 2026, and "Security advisory: Critical remote code execution vulnerabilities, update now", 21 October 2026.
+PHP.net news archive 2026: security releases for PHP 8.2 through 8.6 (17 December 2026), the pre-announcement (16 December 2026), and the remote code execution advisory (21 October 2026).
