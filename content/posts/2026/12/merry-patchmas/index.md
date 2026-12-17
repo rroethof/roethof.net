@@ -3,7 +3,6 @@ title: "Merry Patchmas"
 slug: merry-patchmas
 date: 2026-12-17
 lastmod: 2026-12-17
-draft: true
 author: Ronny Roethof
 categories: ["security-privacy", "career-sysadmin"]
 tags: ["cve", "cisco", "fortinet", "linux-kernel", "php"]
