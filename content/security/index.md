@@ -43,7 +43,7 @@ The security of my systems is a top priority. No matter how much effort I put in
 
 ## Reporting a Vulnerability
 
-For all security related bugs, email github@roethof.net
+For all security related bugs, email security@roethof.net
 
 Please do not publicly disclose these details without contacting me first. In return, I will investigate all received vulnerability reports and, where needed, will take appropriate action as soon as is warranted. In most cases, this will be a workaround/mitigation first, followed by a fix and if required, a public disclosure.
 
@@ -82,7 +82,7 @@ This section will publicly acknowledge individuals who have responsibly disclose
 ## External sources
 For further information on security best practices in open source projects, I recommend consulting the [Open Source Guides](https://opensource.guide/security/).
 
-*This Responsible Disclosure policy is based on an example written by Floor Terra and the [Responsible Disclosure Guideline of the NCSC](https://english.ncsc.nl/publications/publications/2019/juni/01/coordinated-vulnerability-disclosure-the-guideline).*
+*This Responsible Disclosure policy is based on an example written by Floor Terra and the [Responsible Disclosure Guideline of the NCSC](https://www.ncsc.nl/cvd-beleid).*
 
 <div style="text-align: center;">
     <a href="https://www.abuseipdb.com/user/52719" title="AbuseIPDB is an IP address blacklist for webmasters and sysadmins to report IP addresses engaging in abusive behavior on their networks">
